@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <script>
+        if (window.location.protocol === "file:") {
+            window.location.replace(
+                "http://localhost/habitwell_admin/habitwell_admin/"
+            );
+        }
+    </script>
+    
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Judul website -->
+    <title>HabitWell - Panel Administrator</title>
+
+    <!-- Favicon website -->
+    <link rel="icon" href="assets/logo.png" type="image/png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- File CSS utama -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Tempat menampilkan halaman aplikasi -->
+    <div id="root"></div>
+
+    <!-- Tempat menampilkan modal -->
+    <div id="modal" class="hide"></div>
+
+    <!-- Tempat menampilkan notifikasi -->
+    <div id="toast" class="hide"></div>
+
+    <!-- Library Lucide Icons -->
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.383.0/dist/umd/lucide.min.js"></script>
+
+    <!-- File JavaScript utama -->
+    <script src="app.js"></script>
+
+</body>
+</html>
